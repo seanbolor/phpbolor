@@ -1,0 +1,98 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.container{
+    width: 90%;
+    margin: auto;
+    text-align: center;
+}
+
+h1{
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 10px;    
+    display: block;
+    width: 600px;
+}
+
+.card table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.card table td, .card table th{
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+.card table th{
+    font-weight: bold;
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+.card table tr:first-child td{
+    font-weight: bold;
+}
+
+.card img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: inline-block;
+}
+
+p{
+    font-size: 18px;
+    color: #444;
+}
+
+strong{
+    color: #000;
+}
+
+hr{
+    margin: 15px 0;
+    border: 1px solid #ddd;
+}
+
+.array-values{
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+button{
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #0056b3;
+}
+
+@media screen and (max-width: 768px){
+
+    .card{
+        width: 90%;
+    }
+
+}
